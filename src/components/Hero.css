@@ -1,0 +1,169 @@
+/* ==========================
+   ABOUT SECTION
+========================== */
+
+.about-section {
+  padding: 70px 20px;
+  background: linear-gradient(135deg, #fff0f5, #ffe6ef);
+}
+
+/* Section Heading */
+.about-heading {
+  font-size: 36px;
+  text-align: center;
+  margin-bottom: 50px;
+  font-weight: 600;
+  font-family: "Playfair Display", serif;
+  color: #d63384;
+  position: relative;
+  display: inline-block;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.about-heading::after {
+  content: "";
+  width: 60%;
+  height: 3px;
+  background: #d63384;
+  display: block;
+  margin: 6px auto 0;
+  border-radius: 5px;
+}
+
+/* ==========================
+   CONTAINER
+========================== */
+
+.about-container {
+  max-width: 1100px;
+  margin: auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 50px;
+  flex-wrap: wrap;
+  padding: 10px;
+}
+
+/* ==========================
+   LEFT: IMAGE
+========================== */
+
+.about-image {
+  flex: 1;
+  min-width: 240px;
+  max-width: 330px;
+  display: flex;
+  justify-content: center;
+}
+
+.about-photo {
+  width: 100%;
+  max-width: 180px;   /* Controls main size */
+  background: #fff;
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.12);
+  object-fit: contain;
+}
+
+/* ==========================
+   RIGHT: TEXT
+========================== */
+
+.about-text {
+  flex: 1.4;
+  min-width: 260px;
+  padding: 10px;
+}
+
+.artist-name {
+  font-size: 38px;
+  font-family: "Playfair Display", serif;
+  color: #c2185b;
+  margin-bottom: 8px;
+}
+
+.artist-title {
+  font-size: 20px;
+  font-weight: 500;
+  color: #444;
+  margin-bottom: 18px;
+  letter-spacing: 0.5px;
+}
+
+.about-text p {
+  font-size: 18px;
+  line-height: 1.7;
+  margin-bottom: 18px;
+  color: #555;
+}
+
+/* CTA BUTTON */
+.cta-button {
+  padding: 12px 28px;
+  background: #e91e63;
+  color: white;
+  border-radius: 8px;
+  text-decoration: none;
+  font-weight: 500;
+  display: inline-block;
+  transition: 0.2s ease;
+}
+
+.cta-button:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 15px rgba(0,0,0,0.15);
+}
+
+/* ==========================
+   RESPONSIVE (TABLET)
+========================== */
+
+@media (max-width: 768px) {
+  .about-container {
+    flex-direction: column;
+    text-align: center;
+    gap: 30px;
+  }
+
+  .about-photo {
+    max-width: 150px; /* Smaller on tablets */
+  }
+
+  .artist-name {
+    font-size: 32px;
+  }
+
+  .about-text p {
+    font-size: 17px;
+  }
+}
+
+/* ==========================
+   SMALL MOBILE (Android)
+========================== */
+
+@media (max-width: 480px) {
+  .about-photo {
+    max-width: 130px;  /* Smaller for small screens */
+    padding: 15px;
+  }
+
+  .about-heading {
+    font-size: 28px;
+  }
+
+  .artist-name {
+    font-size: 26px;
+  }
+
+  .artist-title {
+    font-size: 16px;
+  }
+
+  .about-text p {
+    font-size: 16px;
+  }
+}
